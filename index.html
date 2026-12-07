@@ -759,6 +759,230 @@
     }
   }
 
+  /* ---------- 大屏适配：2K / 4K 及以上 ---------- */
+  @media (min-width: 2000px) and (min-height: 1100px) {
+    .hud {
+      padding: 3.6vmin 5.926vmin 0;
+      font-size: 1.296vmin;
+    }
+
+    .hud-clock {
+      font-size: 1.667vmin;
+    }
+
+    .hud-clock .sec {
+      margin-left: 0.37vmin;
+    }
+
+    .stage,
+    .view {
+      padding-left: 5.926vmin;
+      padding-right: 5.926vmin;
+    }
+
+    .kicker {
+      font-size: 1.852vmin;
+    }
+
+    .count {
+      margin: 2.4vmin 0 1.8vmin;
+      font-size: 16.5vmin;
+    }
+
+    .schedule {
+      font-size: 1.389vmin;
+    }
+
+    .lead {
+      margin-bottom: 2.4vmin;
+      font-size: 2.3vmin;
+    }
+
+    .jing {
+      margin-bottom: 2vmin;
+    }
+
+    .range {
+      font-size: 1.574vmin;
+    }
+
+    .remain {
+      margin-top: 2vmin;
+      font-size: 1.389vmin;
+    }
+
+    .ended-title {
+      margin: 1.6vmin 0 2vmin;
+      font-size: 13vmin;
+    }
+
+    .ended-clock {
+      font-size: 1.389vmin;
+    }
+
+    .ended-hint {
+      margin-top: 1.296vmin;
+      font-size: 1.111vmin;
+    }
+
+    .ghost-btn {
+      margin-top: 3vmin;
+      padding: 1.2vmin 2.963vmin;
+      font-size: 1.296vmin;
+    }
+
+    .foot {
+      padding: 0 5.926vmin 3.2vmin;
+    }
+
+    .foot-meta {
+      margin-top: 0.926vmin;
+      font-size: 1.111vmin;
+    }
+
+    .start-inner {
+      width: min(92vw, 66.667vmin);
+      padding: 4vmin 0;
+    }
+
+    .seal {
+      width: 5.185vmin;
+      height: 5.185vmin;
+      margin: 0 auto 3vmin;
+      border-width: 0.139vmin;
+      border-radius: 0.556vmin;
+      font-size: 2.7vmin;
+    }
+
+    .start-eyebrow {
+      font-size: 1.019vmin;
+    }
+
+    .start-title {
+      margin: 1.4vmin 0 1.2vmin;
+      font-size: 7vmin;
+    }
+
+    .start-date {
+      font-size: 1.296vmin;
+    }
+
+    .rule {
+      width: 5vmin;
+      margin: 2.8vmin auto;
+    }
+
+    .start-schedule {
+      font-size: 1.481vmin;
+    }
+
+    .start-status {
+      margin-top: 0.926vmin;
+      font-size: 1.204vmin;
+    }
+
+    .start-btn {
+      gap: 1.3vmin;
+      margin-top: 4vmin;
+      padding: 1.5vmin 3.889vmin;
+      font-size: 1.574vmin;
+    }
+
+    .start-btn kbd {
+      padding: 0.185vmin 0.556vmin;
+      border-radius: 0.37vmin;
+      font-size: 0.926vmin;
+    }
+
+    .start-note {
+      margin-top: 1.8vmin;
+      font-size: 1.019vmin;
+    }
+
+    .start-tools {
+      gap: 2.037vmin;
+      margin-top: 4.2vmin;
+    }
+
+    .tool {
+      padding: 0.556vmin 0.185vmin;
+      font-size: 1.111vmin;
+    }
+
+    .tool-sep {
+      height: 0.926vmin;
+    }
+
+    .settings {
+      width: min(92vw, 38.889vmin);
+      max-height: calc(100dvh - 2.963vmin);
+      border-radius: 1.667vmin;
+    }
+
+    .settings form {
+      padding: 3.4vmin;
+    }
+
+    .settings h2 {
+      font-size: 1.944vmin;
+    }
+
+    .settings-note {
+      margin-top: 0.741vmin;
+      font-size: 1.111vmin;
+    }
+
+    .field {
+      margin-top: 1.667vmin;
+      gap: 1.481vmin;
+      font-size: 1.204vmin;
+    }
+
+    .field input {
+      width: 13.704vmin;
+      padding: 0.833vmin 1.111vmin;
+      border-radius: 0.741vmin;
+      font-size: 1.481vmin;
+    }
+
+    .settings-error {
+      margin-top: 0.741vmin;
+      font-size: 1.111vmin;
+    }
+
+    .settings-actions {
+      gap: 0.926vmin;
+      margin-top: 1.481vmin;
+    }
+
+    .primary-btn {
+      padding: 0.833vmin 1.852vmin;
+      font-size: 1.204vmin;
+    }
+
+    .settings-actions .ghost-btn {
+      padding: 0.833vmin 1.667vmin;
+      font-size: 1.204vmin;
+    }
+
+    .settings-exit {
+      margin-top: 1.667vmin;
+      padding-top: 1.296vmin;
+      font-size: 1.019vmin;
+    }
+
+    .toast {
+      bottom: 9vmin;
+      padding: 0.926vmin 1.667vmin;
+      font-size: 1.111vmin;
+    }
+
+    .exit-zone {
+      width: 7.778vmin;
+      height: 7.778vmin;
+    }
+  }
+
   @media (hover: none) {
     .start-btn kbd {
       display: none;
@@ -804,7 +1028,7 @@
     </section>
 
     <section class="view" id="viewMain" aria-label="午休静校进行中" aria-hidden="true">
-      <p class="lead">午休期间 请保持安</p>
+      <p class="lead">午休期间 请保持安静</p>
       <div class="jing" aria-hidden="true">静</div>
       <p class="range" id="mainRange">13:10 — 13:55</p>
       <p class="remain">距结束 <b id="mainRemain">45:00</b></p>
@@ -855,6 +1079,8 @@
       <button type="button" id="soundBtn" class="tool" aria-pressed="true">提示音 开</button>
       <span class="tool-sep" aria-hidden="true"></span>
       <button type="button" id="settingsBtn" class="tool">调整时间</button>
+      <span class="tool-sep" aria-hidden="true"></span>
+      <button type="button" id="legacyBtn" class="tool">切换到原版</button>
     </div>
   </div>
 </div>
@@ -1009,6 +1235,7 @@
   var startBtnText = $('startBtnText');
   var soundBtn = $('soundBtn');
   var settingsBtn = $('settingsBtn');
+  var legacyBtn = $('legacyBtn');
   var settingsDialog = $('settingsDialog');
   var settingsForm = $('settingsForm');
   var startInput = $('startInput');
@@ -1550,6 +1777,10 @@
   }
 
   settingsBtn.addEventListener('click', openSettings);
+
+  legacyBtn.addEventListener('click', function () {
+    window.location.href = './original.html' + (window.location.search || '');
+  });
 
   cancelSettings.addEventListener('click', function () {
     settingsDialog.close();
