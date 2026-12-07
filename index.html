@@ -355,6 +355,23 @@
     border-color: rgba(242, 239, 231, 0.36);
   }
 
+  .ended-switch {
+    margin-top: clamp(16px, 2.6vh, 26px);
+    padding-bottom: 3px;
+    border-bottom: 1px solid rgba(242, 239, 231, 0.16);
+    color: rgba(242, 239, 231, 0.48);
+    font-size: clamp(10px, 0.95vw, 12px);
+    letter-spacing: 0.18em;
+    text-indent: 0.18em;
+    text-decoration: none;
+    transition: color 0.25s, border-color 0.25s;
+  }
+
+  .ended-switch:hover {
+    color: rgba(242, 239, 231, 0.86);
+    border-color: rgba(242, 239, 231, 0.5);
+  }
+
   /* ---------- 底栏 ---------- */
   .foot {
     position: relative;
@@ -831,6 +848,12 @@
       font-size: 1.296vmin;
     }
 
+    .ended-switch {
+      margin-top: 1.6vmin;
+      padding-bottom: 0.37vmin;
+      font-size: 1.111vmin;
+    }
+
     .foot {
       padding: 0 5.926vmin 3.2vmin;
     }
@@ -1039,6 +1062,7 @@
       <h1 class="ended-title">午休结束</h1>
       <p class="ended-clock">现在 <span id="endedClock">--:--:--</span></p>
       <button class="ghost-btn" id="closeBtn" type="button">关闭窗口</button>
+      <a class="ended-switch" href="./original.html">切换到原版</a>
       <p class="ended-hint" id="endedHint" hidden>浏览器未允许自动关闭，请手动关闭此标签页。</p>
     </section>
   </main>
@@ -1762,7 +1786,7 @@
   });
 
   viewEnded.addEventListener('click', function (e) {
-    if (e.target.closest('button')) return;
+    if (e.target.closest('button, a')) return;
     tryCloseWindow();
   });
 
